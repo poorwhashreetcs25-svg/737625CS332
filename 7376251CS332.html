@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Poorwha</title>
+    <style>
+    
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background: #f0f2f5; padding: 40px 20px; color: #333; }
+
+        .resume-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-top: 10px solid #2c3e50; 
+        }
+
+    
+        .sidebar {
+            background: #ffffff;
+            padding: 40px 30px;
+            border-right: 1px solid #eee;
+        }
+
+        
+        .sidebar h2 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            margin-top: 30px;
+        }
+
+        .sidebar p, .sidebar li { font-size: 0.9rem; color: #666; margin-bottom: 10px; }
+        .sidebar ul { list-style: none; }
+
+        .main-content { padding: 40px; }
+
+        .header-info { margin-bottom: 40px; }
+        .header-info h1 { font-size: 2.5rem; text-transform: uppercase; color: #2c3e50; }
+        .header-info p { font-size: 1.1rem; color: #7f8c8d; }
+
+        .section-title {
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #2c3e50;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+            margin-top: 40px;
+        }
+
+        .item { margin-bottom: 25px; }
+        .item-header { display: flex; justify-content: space-between; font-weight: bold; color: #333; }
+        .item-sub { color: #2980b9; font-weight: 600; font-size: 0.95rem; margin-top: 2px; }
+        .item-desc { font-size: 0.9rem; color: #666; margin-top: 5px; }
+
+        @media (max-width: 768px) {
+            .resume-container { grid-template-columns: 1fr; }
+            .sidebar { border-right: none; border-bottom: 1px solid #eee; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <aside class="sidebar">
+            <H1><U>PORTFOLIO</U></H1>
+           <h2>About Me</h2>
+            <p>I am a motivated first-year Engineering student with a strong academic foundation. I am passionate about technology and dedicated to developing my skills in computer science.</p>
+
+            <h2>Contact</h2>
+            <p><strong>Phone:</strong> <a href="tel:7339183894" style="color:inherit; text-decoration:none;">7339183894</a></p>
+            <p><strong>Email:</strong> <a href="mailto:poorwhashreet.cs25@bitsathy.ac.in" style="color:inherit; text-decoration:none;">poorwhashreet.cs25@bitsathy.ac.in</a></p>
+            <p><strong>Location:</strong> Sathyamangalam, Tamil Nadu</p>
+
+            <h2>Skills</h2>
+            <ul>
+                <li>Programming (Python/C)</li>
+                <li>Problem Solving</li>
+                <li>Teamwork</li>
+                <li>Critical Thinking</li>
+                <li>Fast Learner</li>
+            </ul>
+
+            <h2>Languages</h2>
+            <p>English, Tamil</p>
+        </aside>
+
+        <main class="main-content">
+            <div class="header-info">
+                <h1>POORWHA SHREE T</h1>
+                <p>B.E. Computer Science & Engineering Student</p>
+            </div>
+
+            <div class="section-title">Education</div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span>Bannari Amman Institute of Technology</span>
+                    <span>2025 - Present</span>
+                </div>
+                <div class="item-sub">B.E. Computer Science and Engineering (CSE)</div>
+                <p class="item-desc">Currently pursuing 1st Year. Focus on core engineering principles and foundational programming.</p>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span>Higher Secondary School (12th Std)</span>
+                    <span>2024</span>
+                </div>
+                <div class="item-sub">Score: 81%</div>
+                <p class="item-desc">Completed with a focus on Mathematics and Science subjects.</p>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span>Secondary School (10th Std)</span>
+                    <span>2022</span>
+                </div>
+                <div class="item-sub">Score: 90%</div>
+                <p class="item-desc">Demonstrated strong academic excellence across all fundamental subjects.</p>
+            </div>
+
+            <div class="section-title">Areas of Interest</div>
+            <div class="item">
+                <div class="item-sub">Web Development</div>
+                <p class="item-desc">Interested in building responsive and interactive user interfaces using modern web technologies.</p>
+            </div>
+            <div class="item">
+                <div class="item-sub">Data Structures</div>
+                <p class="item-desc">Eager to explore efficient algorithm design and data management.</p>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>
